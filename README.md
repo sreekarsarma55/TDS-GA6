@@ -1,3 +1,5 @@
-# TDS GA6
+# Daily revenue report
 
-This repository will contain the chart revenue report and reproducible extraction instructions when the assignment chart becomes available.
+Assignment: `73efb7845cce0b5427c72819`.
+
+All twelve whole-dollar values were visually transcribed from the selected-date chart screenshots. See extract.txt.
